@@ -1,3 +1,3 @@
 Welcome to the nvim wiki!
 
-Sample ~/.bashrc
+[Sample ~/.bashrc](https://github.com/prestoine/nvim/wiki/Sample-~-.bashrc)
